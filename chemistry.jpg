@@ -1,1 +1,4 @@
+git add chemistry.jpg
+git commit -m "Add chemistry.jpg"
+git push
 
